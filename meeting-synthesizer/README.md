@@ -113,7 +113,7 @@ graph TD
    git add .
    git commit -m "Initial commit: meeting-synthesizer ADK agent"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/meeting-synthesizer.git
+   git remote add origin https://github.com/yennetijahnavi-AI28/Meeting_synthesizer.git
    git push -u origin main
    ```
 
