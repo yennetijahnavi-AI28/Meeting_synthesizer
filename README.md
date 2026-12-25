@@ -36,8 +36,8 @@ graph TD
     START[User Transcript Input] --> SC[Security Checkpoint Node]
     SC -->|SECURITY_EVENT| SF[Security Failure Node]
     SC -->|safe| OA[Orchestrator Agent Node]
-    
-    subgraph Multi-Agent Collaboration (via AgentTool)
+
+    subgraph MultiAgent["Multi-Agent Collaboration (via AgentTool)"]
         OA -->|AgentTool| SA[Summarizer Sub-Agent]
         OA -->|AgentTool| TA[Task Extractor Sub-Agent]
         OA -->|MCPToolset| MCP[MCP Server Tools]
@@ -47,7 +47,7 @@ graph TD
     OA --> AP[Approval Node: HITL RequestInput]
     AP -->|approved| ES[Execute Synthesis Node]
     AP -->|rejected| RN[Rejection Node]
-```
+
 
 ## How to Run
 * **`make playground`**: Launch the interactive Web UI playground (runs on port 18081).
