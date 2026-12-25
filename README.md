@@ -1,6 +1,6 @@
 # Meeting Synthesizer Agent
 
-![Cover Page Banner](assets/cover_page_banner.png)
+![Cover Page Banner](meetingsynthesizer/assets/cover_page_banner.png)
 
 An intelligent, multi-agent AI assistant designed to securely summarize meeting transcripts, extract actionable tasks with assignees, and coordinate actions using the Model Context Protocol (MCP) and Human-in-the-Loop approval.
 
