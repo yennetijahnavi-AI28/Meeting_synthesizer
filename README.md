@@ -47,7 +47,7 @@ graph TD
     OA --> AP[Approval Node: HITL RequestInput]
     AP -->|approved| ES[Execute Synthesis Node]
     AP -->|rejected| RN[Rejection Node]
-
+```
 
 ## How to Run
 * **`make playground`**: Launch the interactive Web UI playground (runs on port 18081).
