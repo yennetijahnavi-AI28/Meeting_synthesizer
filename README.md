@@ -129,8 +129,8 @@ graph TD
 ⚠ **NEVER push `.env` to GitHub. Your API key will be exposed publicly.**
 
 ## Assets
-* **Workflow Diagram**: ![Workflow Architecture](assets/architecture_diagram.png)
-* **Cover Page Banner**: ![Cover Page Banner](assets/cover_page_banner.png)
+* **Workflow Diagram**: ![Architecture Diagram](meeting-synthesizer/assets/architecture_diagram.png)
+* **Cover Page Banner**: ![Cover Page Banner](meeting-synthesizer/assets/cover_page_banner.png)
 
 ## Demo Script
 Refer to [DEMO_SCRIPT.txt](DEMO_SCRIPT.txt) for a step-by-step presentation narrative.
